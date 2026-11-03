@@ -1561,8 +1561,8 @@ html[lang=de] #network .geo-body{gap:14px}
 </div>
 <div class="spoint-card reveal spoint-copy-card">
 <p class="lead" data-i18n="39">Увеличьте ассортимент вашего магазина за счёт продукции бренда AnyWeed.</p>
-<ul class="ticks"><li data-i18n="40">Предоставляем оборудование для размещения продукции</li><li data-i18n="41">Предлагаем B2B-прайс на 60% ниже RRP</li></ul>
-<p class="hl" data-i18n="42">Ваш магазин. Новый ассортимент. Дополнительные возможности для продаж.</p>
+<div class="panel"><ul class="ticks"><li data-i18n="40">Предоставляем оборудование для размещения продукции</li><li data-i18n="41">Предлагаем B2B-прайс на 60% ниже RRP</li></ul></div>
+<p class="fw" data-i18n="42">Ваш магазин. Новый ассортимент. Дополнительные возможности для продаж.</p>
 </div>
 <div class="cs-wrap"><div aria-label="Галерея AnyWeed Point" class="spoint-gallery" id="spoint-gallery">
 <div class="spoint-gallery-track">
@@ -1590,8 +1590,8 @@ html[lang=de] #network .geo-body{gap:14px}
 <h2 class="h2">AnyWeed Supply</h2>
 <p class="sub" data-i18n="44">Ваш бренд. Наша продукция.</p>
 <p class="lead" data-i18n="45">Обеспечиваем ваши магазины продукцией для развития собственного бизнеса.</p>
-<ul class="ticks"><li data-i18n="46">Поставка продукции AnyWeed</li><li data-i18n="47">Возможность развивать собственную торговую концепцию</li><li data-i18n="48">Фокус на вашем бизнесе и продажах</li></ul>
-<p class="hl" data-i18n="49">Вы развиваете продажи. Мы обеспечиваем продукт</p>
+<div class="panel"><ul class="ticks"><li data-i18n="46">Поставка продукции AnyWeed</li><li data-i18n="47">Возможность развивать собственную торговую концепцию</li><li data-i18n="48">Фокус на вашем бизнесе и продажах</li></ul></div>
+<p class="fw" data-i18n="49">Вы развиваете продажи. Мы обеспечиваем продукт</p>
 </div>
 </div></div></section>
 <!-- 10-12 PRODUCTS -->
@@ -2487,5 +2487,24 @@ if(root.classList.contains('lang-modal')){
     else if(e.key==='Tab'){const i=mb.indexOf(document.activeElement);e.preventDefault();mb[(i+(e.shiftKey?-1:1)+mb.length)%mb.length].focus()}});
 }else{apply(window.__lang0||'ru');if(window.__lang0&&new URLSearchParams(location.search).get('lang'))save(window.__lang0)}
 })();
-</script></body>
+</script><style id="aw-unify-formats">
+/* Point + Supply: same list panel and closing line as AnyWeed 360 */
+#spoint .spoint-copy-card .panel,
+#ssupply .supply-no-photo .panel{background:#f1f3ef;border-radius:28px;padding:8px 26px;margin-top:30px;width:100%;box-sizing:border-box}
+#spoint .spoint-copy-card .panel .ticks,
+#ssupply .supply-no-photo .panel .ticks{margin:0;padding:18px 0;gap:0;width:100%}
+#spoint .spoint-copy-card .panel .ticks li,
+#ssupply .supply-no-photo .panel .ticks li{padding:13px 0;border-bottom:1px solid var(--line);font-size:16px;color:var(--g)}
+#spoint .spoint-copy-card .panel .ticks li:last-child,
+#ssupply .supply-no-photo .panel .ticks li:last-child{border-bottom:0}
+#spoint .spoint-copy-card .panel .ticks li::before,
+#ssupply .supply-no-photo .panel .ticks li::before{background-color:var(--g)}
+#spoint .spoint-copy-card .fw{margin-top:34px;color:var(--g);border-left-color:var(--g)}
+#ssupply .supply-no-photo .fw{margin-top:34px;color:#fff;border-left-color:#fff;width:100%;box-sizing:border-box}
+@media(max-width:800px){
+#spoint .spoint-copy-card .panel,#ssupply .supply-no-photo .panel{margin-top:24px;padding-left:18px;padding-right:18px}
+#spoint .spoint-copy-card .fw,#ssupply .supply-no-photo .fw{margin-top:24px}
+}
+</style>
+</body>
 </html>
